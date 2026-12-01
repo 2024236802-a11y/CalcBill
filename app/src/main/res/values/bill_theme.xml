@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ElectricityBillTheme"
+        parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">#183B56</item>
+        <item name="android:colorPrimaryDark">#102A40</item>
+        <item name="android:colorAccent">#AD490E</item>
+        <item name="android:windowBackground">#FFFAF3</item>
+    </style>
+</resources>
