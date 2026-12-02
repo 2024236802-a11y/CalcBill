@@ -3,7 +3,7 @@
     <string name="app_name">CalcBill</string>
     <string name="student_name">Muhammad Luqman Nurhakim Bin Omar</string>
     <string name="student_id">Student ID: 2024212564</string>
-    <string name="github_url"></string>
+    <string name="github_url">https://github.com/2024236802-a11y/CalcBill</string>
     <string name="course_name">ICT602 – Mobile Technology and Development</string>
     <string name="copyright_text">© 2026 Muhammad Luqman Nurhakim Bin Omar. All rights reserved.</string>
     <string name="instructions" formatted="false">1. Select the billing month.\n\n2. Enter your electricity usage from 1 to 1000 kWh.\n\n3. Move the slider to select a rebate from 0% to 5%.\n\n4. Tap Calculate and save. Your total charges and final cost will appear below the button. Each save creates a new bill.\n\n5. Open Bill history and tap a bill to view its details.\n\n6. Tap Edit bill to update the selected bill, or Delete bill and confirm to remove it.</string>

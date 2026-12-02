@@ -81,8 +81,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text=""
-            android:textAllCaps="false" />
+            android:backgroundTint="#183B56"
+            android:text="Open CalcBill on GitHub"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
 
         <TextView
             android:layout_width="wrap_content"
